@@ -1,0 +1,8 @@
+{
+  "description": "SỐNG XANH - Ứng dụng mobile-first cho Thành Đoàn TP.HCM",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "name": "Sống Xanh App"
+}
